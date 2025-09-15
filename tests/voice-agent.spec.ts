@@ -8,4 +8,6 @@ test('interact with an ElevenLabs voice agent', async ({ page }) => {
   }
 
   await page.goto(appUrl);
+
+  await page.pause();
 });
